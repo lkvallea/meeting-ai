@@ -1,0 +1,33 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.env
+
+# Packaging
+*.egg-info/
+dist/
+build/
+
+# Outputs
+out/
+outputs/
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Tests cache
+.pytest_cache/
+
+# Docker
+__docker__/

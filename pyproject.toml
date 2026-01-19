@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meeting-ai"
+version = "0.1.0"
+description = "AI-powered meeting processing pipeline using LangGraph"
+readme = "README.md"
+requires-python = ">=3.9"
+
+authors = [
+  { name = "Luis Valle", email = "valleleas86@gmail.com " }
+]
+
+dependencies = [
+  "langgraph",
+  "langchain-openai",
+  "openai<2",          # evitamos fricción en macOS
+  "python-dotenv",
+  "tqdm",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# Opcional pero recomendado
+[tool.setuptools.package-data]
+meeting_ai = ["prompts/*.md"]

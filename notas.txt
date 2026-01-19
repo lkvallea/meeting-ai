@@ -1,0 +1,1 @@
+python -m meeting_ai.main samples/Simulacion_reunion.mp4 /Users/hey_hapi/Desktop/meetings
